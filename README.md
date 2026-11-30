@@ -13,5 +13,6 @@ Connect with me:
 
 #### Support me
 
-[![GitHub Sponsors](https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=EA4AAA)](https://github.com/sponsors/misa198)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/misa1982)
+<a href="https://paypal.me/thanhvc198">
+  <img src="assets/paypal-donate-button.png" alt="Donate to Airmedy with PayPal" width="160" />
+</a>
